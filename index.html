@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新能源大师班进阶班课程方案 - 卡车维学院</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E40AF',
+                        secondary: '#059669',
+                        accent: '#EA580C',
+                        dark: '#1E293B',
+                        light: '#F8FAFC'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .card-shadow {
+                box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.15);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 20px 60px -15px rgba(0, 0, 0, 0.2);
+            }
+            .gradient-blue {
+                background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 100%);
+            }
+            .gradient-green {
+                background: linear-gradient(135deg, #059669 0%, #10B981 100%);
+            }
+            .gradient-orange {
+                background: linear-gradient(135deg, #EA580C 0%, #F59E0B 100%);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <img src="https://aka.doubaocdn.com/s/gD4M1wSpU7" alt="卡车维学院" class="h-10 w-auto object-contain">
+                    <div>
+                        <h1 class="text-xl font-bold text-dark">卡车维学院</h1>
+                        <p class="text-xs text-gray-500">新能源商用车技术培训专家</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#five-day" class="text-gray-600 hover:text-secondary transition-colors">进阶课程</a>
+                    <a href="#contact" class="text-gray-600 hover:text-primary transition-colors">联系我们</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-primary">
+                        <i class="fa fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="py-16 bg-gradient-to-br from-slate-900 via-blue-900 to-slate-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center bg-white/10 rounded-full px-4 py-2 mb-6">
+                <i class="fa fa-star text-yellow-400 mr-2"></i>
+                <span class="text-sm">专业商用车新能源技术培训</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">新能源大师班进阶班课程方案</h1>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto mb-8">
+                系统性、实战型的新能源重卡维修技术培训，涵盖三电系统、故障排查、上位机操作等核心技能，
+                助力技术人员快速掌握新能源商用车维修核心能力
+            </p>
+            <div class="flex flex-wrap justify-center gap-8">
+                <div class="bg-white/10 rounded-lg px-8 py-4 text-center">
+                    <div class="text-3xl font-bold">200000+</div>
+                    <div class="text-sm text-gray-300 mt-1">累计服务用户</div>
+                </div>
+                <div class="bg-white/10 rounded-lg px-8 py-4 text-center">
+                    <div class="text-3xl font-bold">6000㎡</div>
+                    <div class="text-sm text-gray-300 mt-1">实训基地</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="inline-block bg-blue-100 text-primary text-sm px-4 py-1 rounded-full mb-4">关于我们</span>
+                <h2 class="text-3xl font-bold text-dark mb-4">专业铸就品质，服务创造价值</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">卡车维学院依托山东田中工业装备二十余年商用车行业积淀，致力于打造国内领先的新能源商用车技术培训平台</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <!-- 公司介绍 -->
+                <div class="bg-gradient-to-br from-slate-50 to-blue-50 rounded-2xl p-8 card-shadow">
+                    <div class="flex items-center mb-6">
+                        <div class="w-14 h-14 bg-primary rounded-xl flex items-center justify-center mr-4">
+                            <i class="fa fa-building text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-dark">卡车维学院 × 山东田中工业装备</h3>
+                            <p class="text-gray-500">商用车技术服务领军企业</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4 text-gray-700">
+                        <p>山东田中工业装备成立于2002年，是国内最早专注于商用车后市场服务的专业化企业之一，拥有国家级高新技术企业资质，是中国汽车维修行业协会常务理事单位。</p>
+                        <p>卡车维学院作为田中装备旗下的专业技术培训品牌，传承二十余年商用车维修技术积淀，整合行业顶尖专家资源，打造系统化、标准化、实战化的技术培训体系。</p>
+                        <p>公司拥有6000㎡现代化实训基地，配备重汽、陕汽、三一、解放等主流品牌新能源重卡实训车辆，以及全套三电系统实训台架，可同时容纳200人进行实操训练。</p>
+                    </div>
+                </div>
+                
+                <!-- 行业地位与优势 -->
+                <div class="bg-gradient-to-br from-slate-50 to-green-50 rounded-2xl p-8 card-shadow">
+                    <div class="flex items-center mb-6">
+                        <div class="w-14 h-14 bg-secondary rounded-xl flex items-center justify-center mr-4">
+                            <i class="fa fa-trophy text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-dark">行业地位与核心优势</h3>
+                            <p class="text-gray-500">新能源商用车培训先行者</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <div>
+                                <p class="font-medium">国内首批新能源商用车技术培训机构</p>
+                                <p class="text-sm text-gray-600">2019年率先启动新能源重卡维修技术培训项目</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <div>
+                                <p class="font-medium">主机厂官方认证培训合作机构</p>
+                                <p class="text-sm text-gray-600">重汽/陕汽/三一新能源售后服务指定培训基地</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <div>
+                                <p class="font-medium">自主知识产权课程体系</p>
+                                <p class="text-sm text-gray-600">15套标准化课程，累计开发教材30余万字</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <div>
+                                <p class="font-medium">行业标准参与制定单位</p>
+                                <p class="text-sm text-gray-600">参与起草《新能源商用车维修技术规范》行业标准</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 核心师资团队 -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold text-dark text-center mb-8">核心师资团队</h3>
+                <div class="max-w-md mx-auto">
+                    <div class="bg-white rounded-xl p-6 border border-gray-100 card-shadow card-hover">
+                        <div class="w-20 h-20 rounded-full mx-auto mb-4 overflow-hidden">
+                            <img src="https://aka.doubaocdn.com/s/95Ny1wSpUy" alt="吴本成" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center">
+                            <h4 class="text-lg font-bold text-dark">吴本成</h4>
+                            <p class="text-primary text-sm mb-3">技术总监 · 高级工程师</p>
+                            <p class="text-gray-600 text-sm">车辆工程专业硕士，原重汽技术中心研发工程师，15年商用车技术培训经验，主导编写新能源维修系列教材</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 培训体系特色与成功案例 -->
+            <div class="bg-gradient-to-r from-slate-900 to-slate-800 rounded-3xl p-10 text-white card-shadow">
+                <h3 class="text-2xl font-bold text-center mb-10">培训体系特色与成功服务案例</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white/5 rounded-2xl p-6 text-center card-hover">
+                        <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-5">
+                            <i class="fa fa-cogs text-green-400 text-3xl"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-3">70%实操训练</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">理论与实操3:7配比，真车实练，故障模拟教学</p>
+                    </div>
+                    <div class="bg-white/5 rounded-2xl p-6 text-center card-hover">
+                        <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-5">
+                            <i class="fa fa-users text-orange-400 text-3xl"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-3">20000+学员</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">累计服务全国30个省市2万余名技术人员</p>
+                    </div>
+                    <div class="bg-white/5 rounded-2xl p-6 text-center card-hover">
+                        <div class="w-20 h-20 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-5">
+                            <i class="fa fa-truck text-purple-400 text-3xl"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-3">500+合作企业</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">服务京东物流、顺丰速运、吉安物流等头部企业</p>
+                    </div>
+                </div>
+                <div class="mt-10 pt-8 border-t border-white/10 text-center">
+                    <div class="bg-white/5 rounded-xl px-8 py-5 inline-block">
+                        <p class="text-gray-300">成功案例：为某大型物流集团完成120人新能源维修技术团队定制化培训，技术故障率下降65%，维修效率提升80%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程概述 -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-dark mb-4">选择适合您的培训方案</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">根据技术基础和学习目标，选择最匹配的课程时长，实现精准赋能</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 五天课程卡片 -->
+    <section id="five-day" class="py-8">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl card-shadow card-hover overflow-hidden">
+                <div class="gradient-green px-8 py-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <span class="inline-block bg-white/20 text-white text-sm px-3 py-1 rounded-full mb-3">进阶提升班</span>
+                            <h3 class="text-3xl font-bold text-white">进阶课程</h3>
+                            <p class="text-green-100 mt-2">系统深度培训 · 全面掌握新能源维修技术</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-5xl font-bold text-white">5</div>
+                            <div class="text-green-100">天</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="p-8">
+                    <div class="grid md:grid-cols-3 gap-6 mb-8">
+                        <div class="bg-green-50 rounded-xl p-5">
+                            <div class="text-green-600 font-semibold mb-2">
+                                <i class="fa fa-bullseye mr-2"></i>培训目标
+                            </div>
+                            <p class="text-gray-700 text-sm">全面掌握新能源重卡维修技术，精通热管理、CAN系统等进阶技能，具备独立故障诊断能力</p>
+                        </div>
+                        <div class="bg-green-50 rounded-xl p-5">
+                            <div class="text-green-600 font-semibold mb-2">
+                                <i class="fa fa-users mr-2"></i>适合人群
+                            </div>
+                            <p class="text-gray-700 text-sm">中级维修技师、技术主管、车队维修负责人</p>
+                        </div>
+                        <div class="bg-green-50 rounded-xl p-5">
+                            <div class="text-green-600 font-semibold mb-2">
+                                <i class="fa fa-certificate mr-2"></i>考核认证
+                            </div>
+                            <p class="text-gray-700 text-sm">理论笔试+实操综合考核，合格颁发结业证书</p>
+                        </div>
+                    </div>
+
+                    <!-- 课程概览 -->
+                    <div class="mb-8">
+                        <h4 class="text-xl font-bold text-dark mb-4">课程核心模块</h4>
+                        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                            <div class="text-center p-4 bg-green-50 rounded-lg">
+                                <i class="fa fa-battery-full text-green-500 text-2xl mb-2"></i>
+                                <p class="text-sm font-medium">三电系统</p>
+                            </div>
+                            <div class="text-center p-4 bg-green-50 rounded-lg">
+                                <i class="fa fa-desktop text-green-500 text-2xl mb-2"></i>
+                                <p class="text-sm font-medium">上位机</p>
+                            </div>
+                            <div class="text-center p-4 bg-green-50 rounded-lg">
+                                <i class="fa fa-cogs text-green-500 text-2xl mb-2"></i>
+                                <p class="text-sm font-medium">驱动电机</p>
+                            </div>
+                            <div class="text-center p-4 bg-green-50 rounded-lg">
+                                <i class="fa fa-snowflake-o text-green-500 text-2xl mb-2"></i>
+                                <p class="text-sm font-medium">热管理</p>
+                            </div>
+                            <div class="text-center p-4 bg-green-50 rounded-lg">
+                                <i class="fa fa-exchange text-green-500 text-2xl mb-2"></i>
+                                <p class="text-sm font-medium">CAN系统</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课程亮点 -->
+                    <div class="bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl p-6 mb-8">
+                        <h4 class="text-lg font-bold text-dark mb-4">
+                            <i class="fa fa-lightbulb-o text-green-500 mr-2"></i>五天课程核心亮点
+                        </h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex items-start">
+                                <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <p class="font-medium">增加整车架构深度解析</p>
+                                    <p class="text-sm text-gray-600">重汽/陕汽/三一等主流品牌架构对比学习</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <p class="font-medium">CAN信息采集与分析</p>
+                                    <p class="text-sm text-gray-600">周立功USB-II专业设备实操训练</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <p class="font-medium">多品牌上位机操作</p>
+                                    <p class="text-sm text-gray-600">特百佳/苏州绿控上位机专项训练</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fa fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <div>
+                                    <p class="font-medium">经典故障案例研讨</p>
+                                    <p class="text-sm text-gray-600">真实案例深度分析与经验分享</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 第一天 -->
+                    <div class="mb-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-green-500 text-white rounded-full flex items-center justify-center font-bold mr-3">1</div>
+                            <h4 class="text-xl font-bold text-dark">第一天 · 新能源基础·整车布局·动力电池系统</h4>
+                        </div>
+                        <div class="ml-13 border-l-2 border-green-200 pl-6 space-y-4">
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">08:30-08:45</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场组织</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">培训签到与开班仪式</h5>
+                                <p class="text-gray-600 text-sm mt-1">学员签到、资料发放（专业讲义、操作手册、实训记录簿）；培训场地安全确认；开班致辞，介绍五天课程整体安排与考核标准；学员自我介绍与技术基础调研</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">08:45-10:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">新能源电动汽车维修资质及安全操作规范（进阶版）</h5>
+                                <p class="text-gray-600 text-sm mt-1">国家新能源汽车维修资质认证体系详解；高压安全等级划分与个人防护装备PPE标准；绝缘工具选型、校验与维护周期；维修过程中的安全风险识别（电弧、电击、化学灼伤）与应急处置预案；真实触电事故案例深度分析与教训总结</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">10:10-11:20</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">主流品牌整车架构深度对比</h5>
+                                <p class="text-gray-600 text-sm mt-1">重汽/陕汽/三一/解放四大品牌新能源重卡架构对比分析；三电系统布置差异（中央式/分布式）技术路线解析；高压线束走向设计理念与防护等级；整车VIN码、铭牌参数解读与配置识别；不同品牌高压安全策略对比研究</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">11:30-12:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场实操</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">多品牌实车布局识别训练</h5>
+                                <p class="text-gray-600 text-sm mt-1">四台不同品牌实车分组实训；学员独立完成三电系统位置标注；高压接插件类型识别与解锁方法；小六电系统（PDU/OBC/DCDC/空压机/转向泵）功能辨识；上高压/下高压标准流程分组演练</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">13:30-14:40</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">动力电池系统深度解析</h5>
+                                <p class="text-gray-600 text-sm mt-1">宁德时代/比亚迪/国轩高科三大品牌电池包结构对比；模组串并联架构与电压计算方法；BMS硬件架构（从板+主板）与通讯拓扑；热管理系统（液冷/风冷）设计原理与温控策略；电池健康状态SOH评估方法与衰减模型</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">14:50-16:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课+演示</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">动力电池上位机高级功能</h5>
+                                <p class="text-gray-600 text-sm mt-1">多品牌BMS上位机界面操作对比；实时数据流深度解析（单体电压/温度/电流）；历史故障记录导出与分析；参数配置与标定功能演示；SOC校准与均衡开启条件设置</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">16:10-17:30</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场实操</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">动力电池故障诊断综合实训</h5>
+                                <p class="text-gray-600 text-sm mt-1">讲师预设5类典型故障（单体电压异常、温度传感器故障、通讯中断、绝缘告警、SOC跳变）；学员分组使用上位机进行故障定位；手把手指导完成从报警识别到根因分析的完整流程；典型故障案例：某品牌重卡行驶中掉电故障排查全过程复盘</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 第二天 -->
+                    <div class="mb-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-green-500 text-white rounded-full flex items-center justify-center font-bold mr-3">2</div>
+                            <h4 class="text-xl font-bold text-dark">第二天 · 充换电系统·绝缘故障排查·多合一集成控制器</h4>
+                        </div>
+                        <div class="ml-13 border-l-2 border-green-200 pl-6 space-y-4">
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">08:30-09:40</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">快充系统深度解析与GB/T 27930协议</h5>
+                                <p class="text-gray-600 text-sm mt-1">快充握手流程七阶段详解（物理连接/低压辅助上电/充电握手/参数配置/充电/结束/故障）；GB/T 27930-2015协议报文结构解析；CHR/CHM/CRM/CLP等关键报文含义；充电桩与BMS交互时序图分析；常见充电不握手故障原因分类</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">09:50-11:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">换电系统机械与电气一体化</h5>
+                                <p class="text-gray-600 text-sm mt-1">换电锁止机构（电动/液压）工作原理；换电连接器（高压/低压/冷却）接触电阻检测标准；换电底托定位销磨损检测与更换标准；换电控制系统CAN通讯拓扑；换电过程中12类典型故障代码解析</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">11:10-12:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场实操</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">充换电系统故障模拟实训</h5>
+                                <p class="text-gray-600 text-sm mt-1">充电CC1/CC2电阻测量与故障模拟；充电底座端子退针修复操作；换电锁止机构拆解与润滑保养；学员分组进行"充电失败"故障排查竞赛；真实案例：某物流园30台换电重卡批量无法充电故障排查</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">13:30-14:40</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">绝缘故障排查进阶方法论</h5>
+                                <p class="text-gray-600 text-sm mt-1">绝缘监测仪（IMD）工作原理与阈值设置；进阶二分法排查思路与优化策略；多点接地故障的特殊排查方法；水浸导致绝缘故障的处理规范；绝缘故障误报的识别与区分技巧</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">14:50-16:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场实操</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">复杂绝缘故障排查实战</h5>
+                                <p class="text-gray-600 text-sm mt-1">实车预设3处隐蔽绝缘故障点（高压线束磨损、加热器进水、电机控制器内部漏电）；学员使用绝缘表按进阶方法定位；讲解"分段断电+逐段测量"高级技巧；案例分享：某车队冬季绝缘告警批量故障的根因分析与解决方案</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">16:10-17:30</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课+实操</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">多合一集成控制器深度维修</h5>
+                                <p class="text-gray-600 text-sm mt-1">五合一/六合一集成控制器内部架构（OBC+DCDC+PDU+MCU+空压机驱动）；各模块独立供电与唤醒逻辑；常见故障模式（过流、过温、通讯丢失）诊断流程；上位机读取内部模块数据流；实车测量各输出端口电压与纹波系数</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 第三天 -->
+                    <div class="mb-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-green-500 text-white rounded-full flex items-center justify-center font-bold mr-3">3</div>
+                            <h4 class="text-xl font-bold text-dark">第三天 · 整车架构·电路图识读·整车上位机·CAN系统</h4>
+                        </div>
+                        <div class="ml-13 border-l-2 border-green-200 pl-6 space-y-4">
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">08:30-09:40</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">整车VCU控制策略与能量管理</h5>
+                                <p class="text-gray-600 text-sm mt-1">VCU整车控制器硬件架构与IO接口定义；扭矩控制策略（驾驶员需求解析→扭矩分配→扭矩监控）；能量回收策略（滑行回收/制动回收）标定逻辑；高低压互锁HVIL监测与故障处理；跛行回家模式触发条件与限制策略</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">09:50-11:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">新能源重卡电路图高级识读技巧</h5>
+                                <p class="text-gray-600 text-sm mt-1">高压系统原理图与低压控制图分层识读方法；接插件端子号与线束颜色编码规则；继电器/接触器/预充电阻电路分析；唤醒电路（KL15/KL30/KL31）设计逻辑；保险丝盒分布图与电流容量匹配原则</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">11:10-12:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场实操</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">电路图对照实车测量实训</h5>
+                                <p class="text-gray-600 text-sm mt-1">根据电路图查找实车对应线束端子；测量预充电阻阻值与接触器线圈电阻；验证唤醒信号电压时序；学员独立完成"无法上高压"故障电路分析；使用示波器观察接触器吸合波形</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">13:30-14:40</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">整车上位机综合诊断与数据分析</h5>
+                                <p class="text-gray-600 text-sm mt-1">多品牌整车上位机（重汽/陕汽/三一）操作对比；全系统DTC故障码读取与清除策略；冻结帧数据（Freeze Frame）分析方法；运行数据录制与回放功能；故障码发生时的环境条件（温度/电压/电流）关联分析</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">14:50-16:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">CAN总线系统原理与故障诊断</h5>
+                                <p class="text-gray-600 text-sm mt-1">CAN2.0A/B协议帧结构详解（仲裁域/数据域/CRC）；CAN_H/CAN_L电平标准与差分信号；终端电阻作用与测量方法；CAN总线拓扑结构与节点负载；常见故障（短路/断路/终端电阻丢失）波形特征识别</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">16:10-17:30</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场实操</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">CAN总线故障排查与波形分析</h5>
+                                <p class="text-gray-600 text-sm mt-1">使用示波器测量CAN总线波形；识别正常波形与异常波形（显性/隐性电平偏移）；终端电阻测量与节点定位方法；"CAN总线关闭"故障排查流程；真实案例：某重卡行驶中突然动力中断的CAN故障排查全过程</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 第四天 -->
+                    <div class="mb-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-green-500 text-white rounded-full flex items-center justify-center font-bold mr-3">4</div>
+                            <h4 class="text-xl font-bold text-dark">第四天 · 驱动电机系统·CAN信息采集讲解与实操</h4>
+                        </div>
+                        <div class="ml-13 border-l-2 border-green-200 pl-6 space-y-4">
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">08:30-09:40</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">驱动电机与电机控制器深度原理</h5>
+                                <p class="text-gray-600 text-sm mt-1">永磁同步电机（PMSM）磁场定向控制FOC原理；旋转变压器结构与解码算法；IGBT功率模块工作原理与热设计；电机控制器过流/过温/过压保护策略；电机效率MAP图与最佳工作区间分析</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">09:50-11:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">特百佳/苏州绿控上位机专项训练</h5>
+                                <p class="text-gray-600 text-sm mt-1">特百佳电机控制器上位机全功能操作；苏州绿控系统参数配置与校准；电机相电流/母线电流实时监控；旋变偏移角校准操作步骤；故障码详细解释与处理建议；固件升级操作流程与风险控制</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">11:10-12:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场实操</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">驱动电机系统故障诊断实训</h5>
+                                <p class="text-gray-600 text-sm mt-1">电机三相绕组电阻与绝缘测量；旋变传感器励磁/正弦/余弦信号测量；使用上位机读取电机温度（定子/转子/控制器）；预设"电机过温"、"旋变故障"、"IGBT故障"三类故障；学员独立完成诊断并提交维修方案</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">13:30-14:40</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">CAN信息采集工具与方法</h5>
+                                <p class="text-gray-600 text-sm mt-1">周立功USB-II CAN卡硬件介绍与驱动安装；CANtest/CANScope软件操作界面；CAN总线波特率自动识别；报文过滤与触发设置；DBC数据库文件加载与信号解析；数据记录与导出格式选择</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">14:50-16:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场授课</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">CAN报文分析进阶技巧</h5>
+                                <p class="text-gray-600 text-sm mt-1">标准帧与扩展帧ID分配规则；数据字节序（大端/小端）与信号解析；物理值计算公式（偏移量/比例系数）；报文周期与信号更新频率分析；多帧报文（ISO15765）传输协议；故障诊断服务UDS协议基础</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">16:10-17:30</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">现场实操</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">CAN信息采集与分析综合实训</h5>
+                                <p class="text-gray-600 text-sm mt-1">使用周立功CAN卡连接实车；采集整车CAN总线报文；加载DBC文件解析关键信号（车速、扭矩、SOC、电机转速）；设置触发条件捕捉故障发生时的报文；学员独立完成报文分析报告；实战案例：通过CAN报文分析解决某重卡偶发动力中断问题</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 第五天 -->
+                    <div>
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-green-500 text-white rounded-full flex items-center justify-center font-bold mr-3">5</div>
+                            <h4 class="text-xl font-bold text-dark">第五天 · 典型故障案例专题研讨·结业综合考核</h4>
+                        </div>
+                        <div class="ml-13 border-l-2 border-green-200 pl-6 space-y-4">
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">08:30-09:40</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">案例研讨</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">动力电池系统经典故障案例深度剖析</h5>
+                                <p class="text-gray-600 text-sm mt-1">案例1：某品牌重卡SOC从80%突然跳变到20%故障；案例2：冬季低温环境下电池预热失败导致无法行驶；案例3：电池包进水导致绝缘告警的应急处理；案例4：快充到80%突然停止充电的协议问题；每组学员选派代表分享排查思路，讲师点评总结</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">09:50-11:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">案例研讨</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">驱动与电控系统疑难杂症会诊</h5>
+                                <p class="text-gray-600 text-sm mt-1">案例1：行驶中电机突然限扭的CAN报文分析；案例2：VCU与MCU通讯丢失的间歇性故障；案例3：能量回收失效的多因素排查；案例4：高压接触器粘连的检测与预防；引入"故障树分析FTA"方法，建立标准化排查流程</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">11:10-12:00</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">经验分享</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">维修经验与技术交流</h5>
+                                <p class="text-gray-600 text-sm mt-1">学员分享各自工作中遇到的典型故障；讲师总结新能源重卡维修十大误区；常用维修工具与检测设备推荐；维修资料与技术手册获取渠道；建立技术交流群，持续提供技术支持</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">13:30-14:30</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">理论笔试</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">理论知识综合考核</h5>
+                                <p class="text-gray-600 text-sm mt-1">闭卷笔试，满分100分，60分合格；题型：单选题30题、多选题20题、判断题20题、案例分析题3题；覆盖三电系统、充换电、CAN总线、故障诊断全模块；重点考察原理理解与实际应用能力</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">14:40-16:30</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">实操考核</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">实操技能综合考核</h5>
+                                <p class="text-gray-600 text-sm mt-1">实车设置3处隐蔽故障（绝缘故障+CAN故障+充电故障）；学员独立完成从故障现象描述→故障码读取→数据流分析→故障定位→维修方案→验证修复的完整流程；考核标准：安全操作30分、诊断思路40分、修复结果30分；讲师现场评分并即时反馈</p>
+                            </div>
+                            <div class="bg-gray-50 rounded-lg p-4">
+                                <div class="flex justify-between items-start">
+                                    <span class="text-green-600 font-medium">16:40-17:30</span>
+                                    <span class="text-gray-500 text-sm bg-green-100 px-2 py-1 rounded">结业仪式</span>
+                                </div>
+                                <h5 class="font-semibold mt-1">成绩公布与结业典礼</h5>
+                                <p class="text-gray-600 text-sm mt-1">考核成绩统计与公布；颁发《新能源商用车维修技术进阶培训》结业证书（纸质+电子版）；建立学员培训档案，可查询验证；优秀学员表彰与奖品颁发；集体合影留念，培训圆满结束</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-16 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">立即咨询，开启新能源技术提升之路</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">专业的培训团队，完善的实训基地，助力您快速掌握新能源商用车维修核心技能</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <div class="w-14 h-14 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-map-marker text-blue-400 text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">培训地址</h3>
+                    <p class="text-gray-400">山东省济南市长清区经十西路9999号</p>
+                </div>
+                <div>
+                    <div class="w-14 h-14 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-phone text-green-400 text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">咨询热线</h3>
+                    <p class="text-gray-400">400-0531-806</p>
+                </div>
+                <div>
+                    <div class="w-14 h-14 bg-orange-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-building text-orange-400 text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">实训基地</h3>
+                    <p class="text-gray-400">6000㎡专业实训场地，1000㎡新能源专项实训区</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-slate-950 text-gray-400 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                    <img src="https://aka.doubaocdn.com/s/gD4M1wSpU7" alt="卡车维学院" class="h-10 w-auto object-contain">
+                    <div>
+                        <h3 class="text-white font-bold">卡车维学院</h3>
+                        <p class="text-xs">济南卡维信息技术有限公司</p>
+                    </div>
+                </div>
+                <div class="text-sm text-center md:text-right">
+                    <p>© 2026 卡车维学院 版权所有</p>
+                    <p class="mt-1">新能源商用车技术培训专家</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 平滑滚动脚本 -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
